@@ -3,9 +3,6 @@
 A small, deliberately vulnerable Python service used to demonstrate Sec Agent.
 All code, names and credentials are synthetic.
 
-Push this folder to its own GitHub repository (for example `you/abc-pharma-portal-demo`)
-and point Sec Agent at it.
-
 `findings.json` is the scanner's output. It holds four findings, one per demo scene:
 
 | Finding | What the agent should do |
